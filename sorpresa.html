@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños Mi Amor!</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            transition: all 0.5s ease;
+        }
+        .hidden {
+            display: none !important;
+        }
+        .cake-emoji {
+            font-size: 80px;
+            margin-bottom: 15px;
+            animation: float 3s ease-in-out infinite;
+        }
+        h1 {
+            color: #ff4d6d;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        p {
+            color: #4a4a4a;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+        .btn {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3);
+        }
+        .btn:hover {
+            background-color: #ff758f;
+        }
+        .gift-card {
+            border: 3px dashed #ff4d6d;
+            background-color: #fff0f3;
+        }
+        .gift-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TARJETA PRINCIPAL -->
+    <div id="mainCard" class="card">
+        <div class="cake-emoji">🎂</div>
+        <h1>¡Feliz Cumpleaños, Mi Amor!</h1>
+        <p>¡Feliz cumpleaños al amor de mi vida! Aunque hoy nos separe la distancia, mi corazón está contigo celebrando cada segundo. Gracias por existir, por hacerme tan feliz y por demostrarme que el amor de verdad no tiene fronteras. Te quiero con todo mi corazón y deseo que todos tus sueños se cumplan hoy.</p>
+        <button class="btn" onclick="showGift()">Abrir tu sorpresa 🎁</button>
+    </div>
+
+    <!-- TARJETA DE REGALO -->
+    <div id="giftCard" class="card gift-card hidden">
+        <div class="gift-icon">🎮</div>
+        <h1>Tu Tarjeta de Regalo</h1>
+        <p>¡Para que juguemos juntos en la distancia! Aquí tienes tu código de Xbox Game Pass:</p>
+        <div style="background: white; padding: 15px; border-radius: 10px; margin-bottom: 20px; font-weight: bold; color: #ff4d6d; font-family: monospace; font-size: 18px; letter-spacing: 1px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);">
+            PTPJJ-T7PKQ-W2KC7-KH2K4-JVWJZ
+        </div>
+        <p style="font-size: 14px; font-style: italic;">¡Espero que lo disfrutes muchísimo hoy en tu día!</p>
+    </div>
+
+    <script>
+        function showGift() {
+            document.getElementById('mainCard').classList.add('hidden');
+            document.getElementById('giftCard').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
+
